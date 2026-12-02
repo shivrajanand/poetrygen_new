@@ -18,13 +18,13 @@ if len(sys.argv) < 4:
 # =========================
 # PATHS
 # =========================
-# BASE_MODEL = "unsloth/phi-4"
-BASE_MODEL = "Trained_Models/phi4_sft_merged_bf16"
+BASE_MODEL = "unsloth/phi-4"
+# BASE_MODEL = "Trained_Models/phi4_sft_merged_bf16"
 INPUT_CSV = sys.argv[1]
 
 MAX_NEW_TOKENS = 256
 SAVE_FREQUENCY = 1
-BATCH_SIZE = 20
+BATCH_SIZE = 32
 CONFIG_FILE = sys.argv[2]
 OUTPUT_CSV = sys.argv[3]
 
