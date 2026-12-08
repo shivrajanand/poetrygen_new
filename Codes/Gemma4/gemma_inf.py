@@ -1,119 +1,132 @@
-"""
-Inference with unsloth/gemma-4-31B-it, either the base model or the LoRA
-adapters produced by train.py.
+import sys
 
-Usage:
-    python inference.py --prompt "Why is the sky blue?"
-    python inference.py --model gemma_4_lora --prompt "What is Gemma-4?"
-    python inference.py --image https://example.com/pic.jpg --prompt "Describe this."
-    python inference.py --chat                      # interactive multi-turn chat
-"""
-# NOTE: unsloth must be imported before transformers.
+if len(sys.argv) < 4:
+    print("ERROR:\nProgram Usage: python3 inf_gemma.py <MODEL_PATH> <DATA_FILE_PATH> <OUTPUT_CSV>")
+    sys.exit(1)
+
+import unsloth
 from unsloth import FastModel
 from unsloth.chat_templates import get_chat_template
+import torch
+import pandas as pd
+from tqdm import tqdm
+import os
 
-import argparse
-from transformers import TextStreamer
+MODEL_PATH = sys.argv[1]
+DATA_FILE_PATH = sys.argv[2]
+OUTPUT_CSV = sys.argv[3]
 
-
-def parse_args():
-    p = argparse.ArgumentParser()
-    p.add_argument("--model", default="unsloth/gemma-4-31B-it",
-                   help="Base model name or path to saved LoRA dir (e.g. gemma_4_lora)")
-    p.add_argument("--max_seq_length", type=int, default=8192)
-    p.add_argument("--no_4bit", action="store_true")
-    p.add_argument("--device_map", default="balanced")
-    p.add_argument("--hf_token", default=None)
-    p.add_argument("--prompt", default=None, help="Single-shot user prompt")
-    p.add_argument("--image", default=None, help="Optional image URL / path for --prompt")
-    p.add_argument("--chat", action="store_true", help="Interactive multi-turn chat")
-    p.add_argument("--max_new_tokens", type=int, default=256)
-    # Recommended Gemma-4 settings
-    p.add_argument("--temperature", type=float, default=1.0)
-    p.add_argument("--top_p", type=float, default=0.95)
-    p.add_argument("--top_k", type=int, default=64)
-    p.add_argument("--no_stream", action="store_true", help="Return text instead of streaming")
-    return p.parse_args()
+SPLIT = "test"
+MAX_LEN = 1730
+BATCH_SIZE = 20
+MAX_NEW_TOKENS = 256
+SAVE_FREQUENCY = 1
 
 
-def load(args):
-    model, tokenizer = FastModel.from_pretrained(
-        model_name=args.model,
-        max_seq_length=args.max_seq_length,
-        load_in_4bit=not args.no_4bit,
-        dtype=None,
-        token=args.hf_token,
-        device_map=args.device_map,
-    )
-    tokenizer = get_chat_template(tokenizer, chat_template="gemma-4-thinking")
-    return model, tokenizer
+model, tokenizer = FastModel.from_pretrained(
+    model_name=MODEL_PATH,
+    max_seq_length=MAX_LEN,
+    load_in_4bit=True,
+    dtype=None,
+)
+FastModel.for_inference(model)
+
+tokenizer = get_chat_template(tokenizer, chat_template="gemma-4")
+
+tok = getattr(tokenizer, "tokenizer", tokenizer)
+tok.padding_side = "left"
+if tok.pad_token is None:
+    tok.pad_token = tok.eos_token
 
 
-def generate(model, tokenizer, messages, args):
-    inputs = tokenizer.apply_chat_template(
+def build_prompt(system_prompt, hi):
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": f"Meaning:\n{hi}\n\nGenerate the Sanskrit verse.\n"},
+    ]
+    text = tokenizer.apply_chat_template(
         messages,
-        add_generation_prompt=True,  # must add for generation
-        tokenize=True,
-        return_dict=True,
-        return_tensors="pt",
-    ).to("cuda")
-
-    gen_kwargs = dict(
-        max_new_tokens=args.max_new_tokens,
-        use_cache=True,
-        do_sample=True,
-        temperature=args.temperature,
-        top_p=args.top_p,
-        top_k=args.top_k,
+        tokenize=False,
+        add_generation_prompt=True,
     )
-    if not args.no_stream:
-        gen_kwargs["streamer"] = TextStreamer(tokenizer, skip_prompt=True)
-
-    outputs = model.generate(**inputs, **gen_kwargs)
-
-    # Decode only the newly generated tokens
-    new_tokens = outputs[:, inputs["input_ids"].shape[1]:]
-    return tokenizer.batch_decode(new_tokens, skip_special_tokens=True)[0]
+    return text.replace("<|channel>thought\n<channel|>", "")
 
 
-def user_message(text, image=None):
-    content = []
-    if image:
-        content.append({"type": "image", "image": image})
-    content.append({"type": "text", "text": text})
-    return {"role": "user", "content": content}
+if os.path.exists(OUTPUT_CSV):
+    print(f"Resuming from {OUTPUT_CSV}")
+    df = pd.read_csv(OUTPUT_CSV)
+else:
+    df = pd.read_csv(DATA_FILE_PATH)
+    df = df[df["split"] == SPLIT].copy().reset_index(drop=True)
+    df["model_out"] = ""
+
+df = df[df["split"] == SPLIT].copy().reset_index(drop=True)
+
+if "model_out" not in df.columns:
+    df["model_out"] = ""
+
+df["model_out"] = df["model_out"].astype("object")
+
+pending_mask = (
+    df["model_out"].isna()
+    | (df["model_out"].astype(str).str.strip() == "")
+)
+
+pending_indices = df.index[pending_mask].tolist()
+
+size = len(df)
+
+print(f"Total Samples     = {size}")
+print(f"Already Completed = {size - len(pending_indices)}")
+print(f"Remaining Samples = {len(pending_indices)}")
+
+# if pending_indices:
+#     i0 = pending_indices[0]
+#     print("-" * 80)
+#     print(build_prompt(df.at[i0, "prompt"], df.at[i0, "hi"]))
+#     print("-" * 80)
 
 
-def main():
-    args = parse_args()
-    model, tokenizer = load(args)
+for step, start in enumerate(
+    tqdm(range(0, len(pending_indices), BATCH_SIZE)), start=1
+):
+    batch_idx = pending_indices[start:start + BATCH_SIZE]
 
-    if args.chat:
-        history = []
-        print("Interactive chat. Type 'exit' to quit.\n")
-        while True:
-            try:
-                text = input("\nYou: ").strip()
-            except (EOFError, KeyboardInterrupt):
-                break
-            if text.lower() in {"exit", "quit"}:
-                break
-            if not text:
-                continue
-            history.append(user_message(text))
-            print("Gemma: ", end="", flush=True)
-            reply = generate(model, tokenizer, history, args)
-            if args.no_stream:
-                print(reply)
-            history.append({"role": "assistant",
-                            "content": [{"type": "text", "text": reply}]})
-        return
+    prompts = [
+        build_prompt(df.at[idx, "prompt"], df.at[idx, "hi"])
+        for idx in batch_idx
+    ]
 
-    prompt = args.prompt or "Continue the sequence: 1, 1, 2, 3, 5, 8,"
-    reply = generate(model, tokenizer, [user_message(prompt, args.image)], args)
-    if args.no_stream:
-        print(reply)
+    enc = tok(
+        prompts,
+        return_tensors="pt",
+        padding=True,
+        add_special_tokens=False,   # <bos> is already in the chat template text
+    ).to(model.device)
 
+    with torch.no_grad():
+        out = model.generate(
+            **enc,
+            max_new_tokens=MAX_NEW_TOKENS,
+            do_sample=False,
+            use_cache=True,
+            pad_token_id=tok.pad_token_id,
+        )
 
-if __name__ == "__main__":
-    main()
+    new_tokens = out[:, enc["input_ids"].shape[1]:]
+    batch_predictions = [
+        p.strip()
+        for p in tok.batch_decode(
+            new_tokens, skip_special_tokens=True
+        )
+    ]
+
+    df.loc[batch_idx, "model_out"] = batch_predictions
+
+    if step % SAVE_FREQUENCY == 0:
+        df.to_csv(OUTPUT_CSV, index=False, encoding="utf-8")
+
+df.to_csv(OUTPUT_CSV, index=False, encoding="utf-8")
+
+print(f"Saved output to {OUTPUT_CSV}")
+print(f"Completed: {df['model_out'].notna().sum()}/{len(df)}")
