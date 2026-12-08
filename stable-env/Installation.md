@@ -19,4 +19,16 @@ python -m pip install \
 # 5. Check dependencies
 python -m pip check
 
-**NOTE: tested on an NVIDIA L40 with CUDA 12.8.**
+**NOTE: tested on an NVIDIA L40 with CUDA 12.8 and 13.0.**
+**NOTE: VLLM experiment was not performed using this environment since vllm was clashing with unsloth in our setup. A vllm based env is also provided in vllm-requiremets.txt**
+
+# How to run: 
+```bash
+git clone https://github.com/shivrajanand/poetrygen_new.git
+
+cd poetrygen_new
+
+cd stable-env
+
+bash install.sh
+```

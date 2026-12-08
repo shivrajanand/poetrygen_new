@@ -94,10 +94,10 @@ tensorboard==2.21.0
 tensorboard-data-server==0.7.2
 threadpoolctl==3.7.0
 tokenizers==0.22.2
-torch==2.11.0+cu128
-torchao==0.18.0
-torchaudio==2.11.0+cu128
-torchvision==0.26.0+cu128
+# torch==2.11.0+cu128
+# torchao==0.18.0
+# torchaudio==2.11.0+cu128
+# torchvision==0.26.0+cu128
 tqdm==4.67.3
 transformers==5.5.0
 triton==3.6.0
@@ -116,4 +116,4 @@ xxhash==4.0.1
 yarl==1.25.1
 zipp==4.1.0
 unsloth==2026.10.9
-flash-attn==2.8.3
+# flash-attn==2.8.3
