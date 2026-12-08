@@ -1,3 +1,9 @@
+# ACTIVATE VLLM USING 
+
+"""
+CUDA_VISIBLE_DEVICES=1 VLLM_SERVER_DEV_MODE=1 VLLM_WORKER_MULTIPROC_METHOD=spawn vllm serve Trained_Models/phi4_sft_merged_bf16 --host 0.0.0.0 --port 8000 --tensor-parallel-size 1 --data-parallel-size 1 --gpu-memory-utilization 0.75 --dtype bfloat16 --kv-cache-dtype auto --model-impl vllm --uvicorn-log-level info --max-model-len 1700 --enable-scale-out --weight-transfer-config '{"backend": "nccl"}' --logprobs-mode processed_logprobs --max-logprobs -1 2>&1 | tee vllm_server.log
+"""
+
 import os
 import json
 import random
