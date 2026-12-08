@@ -19,10 +19,10 @@ torch.cuda.manual_seed_all(42)
 
 HYPERPARAMS = {
     "MODEL_NAME": "unsloth/gemma-4-31B-it",
-    "MAX_LEN": 0, #based on token length analysis
+    "MAX_LEN": 750, #based on token length analysis
     "LOAD_IN_4BIT": True,
-    "BATCH_SIZE":16,
-    "GRAD_ACC": 2,
+    "BATCH_SIZE":8,
+    "GRAD_ACC": 4,
     "EPOCHS": 5,
     "LR": 2.4e-4,
     "LOG_STEPS": 10,
@@ -33,15 +33,15 @@ HYPERPARAMS = {
     "WARMUP_RATIO": 0.05,
     "MAX_GRAD_NORM": 1.0,
 
-    "LORA_R": 32,
-    "LORA_ALPHA": 64,
+    "LORA_R": 64,
+    "LORA_ALPHA": 128,
     "LORA_DROPOUT": 0.1,
     
     "ES_THRESHOLD": 0.001,
     "ES_PATIENCE": 5,
     
     "DATA_FILE_PATH": "Files/v3_gitapress_final.csv",
-    "OUTPUT_DIR": "Trained_Models/Gemma4/gemma4-31B-0shot",
+    "OUTPUT_DIR": "Trained_Models/Gemma4/gemma4-31B-0shot-r64-a128",
 
 }
 
@@ -63,12 +63,13 @@ model = FastModel.get_peft_model(
     finetune_attention_modules = True,  # Attention good for GRPO
     finetune_mlp_modules       = True,  # Should leave on always!
 
-    r = 32,           # Larger = higher accuracy, but might overfit
-    lora_alpha = 8,  # Recommended alpha == r at least
-    lora_dropout = 0,
+    r = HYPERPARAMS["LORA_R"],           # Larger = higher accuracy, but might overfit
+    lora_alpha = HYPERPARAMS["LORA_ALPHA"],  # Recommended alpha == r at least
+    lora_dropout = HYPERPARAMS["LORA_DROPOUT"],
     bias = "none",
     random_state = 3407,
 )
+
 
 ds = load_dataset('csv', data_files=HYPERPARAMS["DATA_FILE_PATH"])["train"]
 
@@ -105,11 +106,12 @@ def format_and_tokenize(batch):
             add_generation_prompt=False
         )
         
+        text = text.replace("<|channel>thought\n<channel|>", "")        
         texts.append(text)
     
     return {"text": texts}
 
-tokenizer = get_chat_template(tokenizer, chat_template="phi-4")
+tokenizer = get_chat_template(tokenizer, chat_template="gemma-4")
 
 train_ds = train_ds.map(format_and_tokenize, batched=True)
 val_ds = val_ds.map(format_and_tokenize, batched=True)
@@ -160,7 +162,7 @@ trainer = SFTTrainer(
         fp16=False,
         bf16=True,
 
-        load_best_model_at_end=False,
+        load_best_model_at_end=True,
         metric_for_best_model="eval_loss",
         greater_is_better=False,
         
@@ -172,8 +174,8 @@ trainer = SFTTrainer(
 
 trainer = train_on_responses_only(
     trainer,
-    instruction_part="<|im_start|>user<|im_sep|>",
-    response_part="<|im_start|>assistant<|im_sep|>",
+    instruction_part = "<|turn>user\n",
+    response_part = "<|turn>model\n",
 )
 
 trainer.train()
