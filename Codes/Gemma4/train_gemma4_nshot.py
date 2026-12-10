@@ -8,7 +8,7 @@ from unsloth.chat_templates import train_on_responses_only
 import json
 from transformers import EarlyStoppingCallback
 import random
-
+import sys
 import os
 os.environ["HF_HUB_OFFLINE"] = "0"
 os.environ["TRANSFORMERS_OFFLINE"] = "0"
@@ -19,10 +19,10 @@ torch.cuda.manual_seed_all(42)
 
 HYPERPARAMS = {
     "MODEL_NAME": "unsloth/gemma-4-31B-it",
-    "MAX_LEN": 750, #based on token length analysis
+    "MAX_LEN": int(sys.argv[1]), #based on token length analysis
     "LOAD_IN_4BIT": True,
-    "BATCH_SIZE":8,
-    "GRAD_ACC": 4,
+    "BATCH_SIZE": int(sys.argv[2]), #8,
+    "GRAD_ACC": int(sys.argv[3]), #4
     "EPOCHS": 5,
     "LR": 2.4e-4,
     "LOG_STEPS": 10,
@@ -33,15 +33,15 @@ HYPERPARAMS = {
     "WARMUP_RATIO": 0.05,
     "MAX_GRAD_NORM": 1.0,
 
-    "LORA_R": 64,
-    "LORA_ALPHA": 128,
+    "LORA_R": 32,
+    "LORA_ALPHA": 64,
     "LORA_DROPOUT": 0.1,
     
     "ES_THRESHOLD": 0.001,
     "ES_PATIENCE": 5,
     
-    "DATA_FILE_PATH": "Files/v3_gitapress_final.csv",
-    "OUTPUT_DIR": "Trained_Models/Gemma4/gemma4-31B-0shot-r64-a128",
+    "DATA_FILE_PATH": int(sys.argv[4]),
+    "OUTPUT_DIR":  int(sys.argv[5]) #"Trained_Models/Gemma4/gemma4-31B-0shot-r64-a128",
 
 }
 
