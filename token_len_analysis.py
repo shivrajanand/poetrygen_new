@@ -4,10 +4,10 @@ from transformers import AutoTokenizer
 # ======================================================
 # Hyperparameters
 # ======================================================
-MODEL_NAME = "unsloth/gemma-4-31B-it"
+MODEL_NAME = "soketlabs/EKA-1"
 CSV_FILE = "Files/v3_gitapress_final.csv"
-# TEXT_COLUMNS = ['prompt',"hi", "sa"]  #Uncomment this for training
-TEXT_COLUMNS = ['sa'] #Uncomment this for infernece  
+TEXT_COLUMNS = ['prompt',"hi", "sa"]  #Uncomment this for training
+# TEXT_COLUMNS = ['sa'] #Uncomment this for infernece  
 SPLIT = "train"            
 
 # ======================================================
