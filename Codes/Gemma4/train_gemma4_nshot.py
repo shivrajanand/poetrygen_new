@@ -40,10 +40,12 @@ HYPERPARAMS = {
     "ES_THRESHOLD": 0.001,
     "ES_PATIENCE": 5,
     
-    "DATA_FILE_PATH": int(sys.argv[4]),
-    "OUTPUT_DIR":  int(sys.argv[5]) #"Trained_Models/Gemma4/gemma4-31B-0shot-r64-a128",
+    "DATA_FILE_PATH": sys.argv[4],
+    "OUTPUT_DIR":  sys.argv[5]#"Trained_Models/Gemma4/gemma4-31B-0shot-r64-a128",
 
 }
+
+print(json.dumps(HYPERPARAMS, indent=4, default=str))
 
 os.makedirs(HYPERPARAMS["OUTPUT_DIR"], exist_ok=True)
 

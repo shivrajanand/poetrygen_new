@@ -201,5 +201,7 @@ scores) is written back to the original CSV path.
 |unsloth/Qwen3.8-27B   | Files/v3_gitapress_final_1shot_prompts.csv|train|prompt, hi, sa|  23336|651 |  694 | 705.25  |730 | 780 | 953 |1166|
 |unsloth/Qwen3.8-27B   | Files/v3_gitapress_final_3shot_prompts.csv|train|prompt, hi, sa|  23316|904 |  948 | 970.72  |988 | 1121|1459 |1719|
 |unsloth/gemma-4-31B-it| Files/v3_gitapress_final.csv              |train|prompt, hi, sa|  23346|446 |  488 | 491.63  |507 | 519 | 586 |730 |
+|unsloth/gemma-4-31B-it| Files/v3_gitapress_final_1shot_prompts.csv|train|prompt, hi, sa|  23336|549 |  592 | 598.31  |614 | 640 | 755 |895 |
+|unsloth/gemma-4-31B-it| Files/v3_gitapress_final_3shot_prompts.csv|train|prompt, hi, sa| 23316 |733 |  762 | 776.99  |788 | 872 |1111 |1280|
 | soketlabs/EKA-1      | Files/v3_gitapress_final.csv              |train| sa           |  23346| 19 |   29 |   30.15 | 34 |  42 |  68 | 87 |
 | soketlabs/EKA-1      | Files/v3_gitapress_final.csv              |train|prompt, hi, sa|  23346|453 |  494 |  498.06 |514 | 527 | 593 |742 |
