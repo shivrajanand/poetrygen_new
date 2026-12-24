@@ -26,7 +26,7 @@ torch.manual_seed(42)
 torch.cuda.manual_seed_all(42)
 
 HP = {
-    "MODEL_NAME": "unsloth/phi-4",
+    "MODEL_NAME": "Trained_Models/phi4_sft_merged_bf16",
 
     "VLLM_HOST": "127.0.0.1",
     "VLLM_PORT": 8000,
@@ -45,7 +45,7 @@ HP = {
     "BATCH_SIZE": 4,
     "GRAD_ACC": 8,
     "MAX_STEPS": 0,    
-    "EPOCHS": 1,           
+    "EPOCHS": 3,           
     "LR": 5e-5,
     "LOG_STEPS": 1,
     "SAVE_STEPS": 100,
@@ -62,8 +62,8 @@ HP = {
 
     "SEMANTIC_DEVICE": "cpu", 
 
-    "DATA_FILE_PATH": "Files/v3_gitapress_grpo_train_balanced.csv",
-    "OUTPUT_DIR": "Trained_Models/Phi4-14B-base-grpo-vllm-balanced",
+    "DATA_FILE_PATH": "Files/v3_gitapress_final.csv",
+    "OUTPUT_DIR": "Trained_Models/Phi4-14B-grpo-vllm",
 }
 
 os.makedirs(HP["OUTPUT_DIR"], exist_ok=True)
@@ -104,11 +104,13 @@ def build_prompt(example):
 
 train_ds = train_ds.map(build_prompt)
 
-# from datasets import concatenate_datasets
-# anu   = train_ds.filter(lambda x: x["meter_cd"] == "Anuṣṭubh").shuffle(seed=42).select(range(1500))
-# other = train_ds.filter(lambda x: x["meter_cd"] != "Anuṣṭubh")
-# train_ds = concatenate_datasets([anu, other]).shuffle(seed=42)
+from datasets import concatenate_datasets
+anu   = train_ds.filter(lambda x: x["meter_cd"] == "Anuṣṭubh").shuffle(seed=42).select(range(1500))
+other = train_ds.filter(lambda x: x["meter_cd"] != "Anuṣṭubh")
+train_ds = concatenate_datasets([anu, other]).shuffle(seed=42)
 
+print("Final dataset size:", len(train_ds))
+print("Final distribution:", sorted(Counter(train_ds["meter_cd"]).items()))
 
 # TODO (sanity check, once): the SFT run used Unsloth's "phi-4" chat template. Print the rendered prompt and
 # compare it with what you trained on (<|im_start|>system<|im_sep|> ... <|im_end|> ... assistant<|im_sep|>):
@@ -282,7 +284,7 @@ trainer = GRPOTrainer(
     peft_config=peft_config,
 )
 
-trainer.train()
+trainer.train(resume_from_checkpoint="/home/shivraj-pg/poetrygen_new/Trained_Models/GRPO-Saved-Checks/checkpoint-1540")
 
 trainer.save_model(HP["OUTPUT_DIR"] + "/final_model")   # saves the LoRA adapter
 tokenizer.save_pretrained(HP["OUTPUT_DIR"] + "/final_model")
