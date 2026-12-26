@@ -11,3 +11,4 @@ vasantatilaka_hpo.db
 *.sh
 analysis.ipynb
 vllm_server.log
+auto_resume.log

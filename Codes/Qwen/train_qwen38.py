@@ -141,7 +141,7 @@ trainer = SFTTrainer(
     eval_dataset=val_ds,
     dataset_text_field="text",
     max_seq_length=HYPERPARAMS["MAX_LEN"],
-    packing=True,
+    packing=False,
     dataset_num_proc=1,
     callbacks=[EarlyStoppingCallback(early_stopping_patience=HYPERPARAMS["ES_PATIENCE"], early_stopping_threshold = HYPERPARAMS["ES_THRESHOLD"])],
     args=SFTConfig(

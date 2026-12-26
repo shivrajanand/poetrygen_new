@@ -69,7 +69,7 @@ HP = {
 
     "BATCH_SIZE": 4,
     "GRAD_ACC": 8,
-    "EPOCHS": 1,
+    "EPOCHS": 4,
     "LR": 5e-5,
     "LOG_STEPS": 1,
     "SAVE_STEPS": 100,
@@ -341,7 +341,7 @@ trainer = GRPOTrainer(
 trainer.model.print_trainable_parameters()
 
 # Fresh LoRA on top of the merged SFT model (the old checkpoint is already merged in)
-trainer.train()
+trainer.train(resume_from_checkpoint="/home/shivraj-pg/poetrygen_new/Trained_Models/Qwen38-27B-grpo/checkpoint-2310")
 
 trainer.save_model(HP["OUTPUT_DIR"] + "/final_model")   # saves the LoRA adapter
 tokenizer.save_pretrained(HP["OUTPUT_DIR"] + "/final_model")
