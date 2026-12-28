@@ -7,12 +7,12 @@ VLLM_WORKER_MULTIPROC_METHOD=spawn \
 vllm serve Trained_Models/Qwen38-27B-merged-CL1-c2500 \
 --quantization fp8 \
 --dtype bfloat16 \
---gpu-memory-utilization 0.90 \
+--gpu-memory-utilization 0.80 \
 --host 0.0.0.0 \
 --port 8000 \
 --tensor-parallel-size 1 \
 --data-parallel-size 1 \
---max-num-seqs 128 \
+--max-num-seqs 80 \
 --kv-cache-dtype auto \
 --model-impl vllm \
 --uvicorn-log-level info \

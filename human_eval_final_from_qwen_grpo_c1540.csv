@@ -1,0 +1,1801 @@
+test-set-index,GT-sanskrit-shloka,GT-hindi-prose,GT-meter-name,generation-prompt,Predicted-output,Evaluated-meter,Evaluated-syllabic-weight,Evaluated-Half-Accuracy,Evaluated-Full-Accuracy,Evaluated-Semantic-similarity
+2526,अहंकारं बलं दर्प कामं क्रोधं च संश्रिताः मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥,"तथा वे अहंकार, बल, घमण्ड, कामना और क्रोधादि के परायण हुए एवं दूसरोंकी निन्दा करनेवाले पुरुष अपने और दूसरोंके शरीर में स्थित मुझ अन्तर्यामीसे द्वेष करनेवाले हैं ॥",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",अहंकारं बलं दर्पं कामं क्रोधं च संश्रिताः मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥,Anuṣṭubh,32.0,1,1,0.7836173176765442
+2444,मनो नाम महाव्याघ्रो विषयारण्यभूमिषु चरत्यत्र न गच्छन्तु साधवो ये मुमुक्षवः ॥,"मन नामका भयङ्कर व्याघ्र विषयरूप वनमें घूमताफिरता है जो साधु मुमुक्षु हैं, वे वहाँ यँ",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",विषयारण्यमाविष्ठं मनो नामास्तु भीषणः भ्रमते व्याघ्ररूपेण साधवो यान्ति संयमम्,Anuṣṭubh,32.0,1,1,0.7348997592926025
+1335,तं विनाशय भद्रं ते मा ते बुद्धिरतोऽन्यथा प्राप्स्यसे महती कीर्ति शाश्वतीमव्ययां ध्रुवाम् ॥,महाराज ! आपका कल्याण हो आप उस दैत्यका विनाश कीजिये इसके विपरीत आपको कोई विचार नहीं करना चाहिये उसका वध करके आप सदा बनी रहनेवाली अक्षय एवं महान् कीर्ति प्राप्त करेंगे ॥,Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",नास्य दैत्यस्य संत्रासो विधेयः स्वस्ति ते भव हत्वा तं प्राप्यसे कीर्तिं शाश्वतीं महतीं भवः ॥,Anuṣṭubh,32.0,1,1,0.700529932975769
+2179,शिखण्डी नहुषो बभ्रुर्दिवःस्पृक् त्वं पुनर्वसुः सुबभ्रू रुक्मयज्ञश्च सुषेणो दुन्दुभिस्तथा ॥,"‘आप अपने मस्तकपर मोरका पंख धारण करते हैं आप ही पूर्वकालमें राजा नहुष होकर प्रकट हुए थे आप सम्पूर्ण आकाशको व्याप्त करनेवाले महेश्वर तथा एक ही पैरमें आकाशको नाप लेनेवाले विराट् हैं आप ही पुनर्वसु नक्षत्रके रूपमें प्रकाशित हो रहे हैं सुबभ्रु , रुक्मयज्ञ , सुषेण तथा दुन्दुभिस्वरूप हैं",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",शिखी नहुष आकाशो विराट् पुनर्वसो हि वै सुबभ्रुरुक्मयज्ञश्च सुषेणो दुन्दुभो हि सः,Anuṣṭubh,32.0,1,1,0.2934332489967346
+737,कामो लोभस्तथा क्रोधो दम्भश्चत्वार इत्यमी महाद्वाराणि वीचीनां तस्मादेतांस्तु वर्जयेत् ॥,"काम, लोभ, क्रोध, दम्भ ये नरकके चार महाद्वार हैं, इस कारण इनको त्यागना चाहिये ॥",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",कामो लोभस्तथा क्रोधो दम्भश्चत्वारदारकः नरकस्य महाद्वारं तस्मात्तान्यवतारयेत् ॥,Anuṣṭubh,32.0,1,1,0.9280143976211548
+2397,उत्क्रामन्तं स्थितं वापि भुञ्जानं वा गुणान्वितम् विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः ॥,"परन्तु शरीर छोड़कर जाते हुएको अथवा शरीरमें स्थित हुएको और विषयोंको भोगते हुएको अथवा तीनों गुणोंसे युक्त हुए को भी अज्ञानीजन नहीं जानते हैं, केवल ज्ञानरूप नेत्रोंवाले ज्ञानीजन ही तत्त्वसे जानते हैं ॥",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",उत्क्रमन्तं स्थितं वापि भुञ्जानं वा गुणान्वितम् विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः ॥,Anuṣṭubh,32.0,1,1,0.5434185862541199
+1539,इत्येते चतुरो वर्णा येषां ब्राह्मी सरस्वती विहिता ब्रह्मणा पूर्वं लोभात् त्वज्ञानतां गताः,"इस प्रकार ये चार वर्ण हुए, जिनके लिये ब्रह्माजीने पहले ब्राह्मी सरस्वती प्रकट की परंतु लोभविशेषके कारण शूद्र अज्ञानभावको प्राप्त हुए — वेदाध्ययनके अनधिकारी हो गये",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",एवं चत्वारि वर्णास्मु ब्राह्मी सरस्वती पुरा लोभविशेषहेतोर्थ शूद्राज्ञानमवाप्ययात्,Anuṣṭubh,32.0,1,1,0.7533515691757202
+208,ऋजोर्मृदोर्वदान्यस्य ह्रीमतः सत्यवादिनः नान्यो ज्ञातेर्महाबाहो विनाशमभिनन्दति ॥,"महाबाहो! जो सरल, कोमल स्वभाववाला, उदार, लज्जाशील और सत्यवादी है; ऐसे राजाके विनाशका समर्थन कुटुम्बीके सिवा दूसरा नहीं कर सकता",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",आर्जवस्मर्दवोदारो ह्रीमान् सत्यवदो नृपः कुटुम्बेन विनाशाय नान्येन महबाहव ॥,Anuṣṭubh,32.0,1,1,0.7010354399681091
+1566,निधायेन्द्रजितं लङ्कारक्षणार्थं महाद्युतिः स्वयं जगाम युद्धाय रामेण सह राक्षसः ॥,और वह महातेजस्वी राक्षस लङ्काकी रक्षाके लिये इन्द्रजित्को नियुक्त कर स्वयं रघुनाथजीसे लड़नेके लिये चला ॥,Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",लङ्कारक्षाय देवस्तु इन्द्रजिं नियवेशयत् स्वयम् रघुपतिं योद्धुं जगाम महतेजसः ॥,Anuṣṭubh,32.0,1,1,0.7035075426101685
+2365,सारथ्यमर्जुनस्याजौ कुर्वन् गीतामृतं ददौ लोकत्रयोपकाराय तस्मै ब्रह्मात्मने नमः,"जिन्होंने अर्जुनका सारथित्व करते समय तीनों लोकोंके उपकारके लिये गीता अमृत प्रदान किया था, उन ब्रह्मात्मा श्रीकृष्णको नमस्कार है",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",योऽर्जुनस्य सवार्यस्थे गीतामृतमदाद्विधुः त्रैलोक्यस्य हितार्थाय तस्मै ब्रह्मात्मने नमः,Anuṣṭubh,32.0,1,1,0.8161394000053406
+2546,ब्राह्मणो ऋग्यजुःसाम्नां मूढः कृत्वा तु विप्लवम् कल्पमेकं कृमिः सोऽथ नानाविष्ठासु जायते ),"जो मूर्ख ब्राह्मण ऋग्वेद, यजुर्वेद और सामवेदके मन्त्रोंका विप्लव करता है, वह एक कल्पतक नाना प्राणियोंकी विष्ठाओंका कीड़ा होता है",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",ऋचो यजूंषि सामानि यो मूढः संविपल्यते ब्राह्मणः स कले काले विड्भाभुग् भवते जनः,Anuṣṭubh,32.0,1,1,0.5828453302383423
+2879,द्विविधौ चाप्युभावेतौ धर्माधर्मौ विजानताम् अप्रवृत्तिः प्रवृत्तिश्च द्वैविध्यं लोकवेदयोः ॥,"इस प्रकार विज्ञ पुरुषोंकी दृष्टिमें धर्म और अधर्म दोनों ही देशकालके भेदसे दोदो प्रकारके हैं धर्माधर्ममें जो अप्रवृत्ति और प्रवृत्ति होती हैं, ये भी लोक और वेदके भेदसे दो प्रकारकी हैं",Anuṣṭubh,"Objective:
+
+Generate a sanskrit verse in Anuṣṭubh meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+The goal is to generate Sanskrit verse that follows the anushtup meter rules for the given input translation.
+RULES:
+Verse Rules:
+The verse contains 32 syllables/akshara and 4 padas in total.
+The verse is divided in 2 lines, each containing 16 syllables.
+Each line is divided into 2 padas (quartets),each containing exactly 8 syllables.
+The fifth syllable of every pada must be LAGHU or short.
+The sixth syllable of every pada must be GURU or long.
+The seventh syllable of the second and the fourth pada must be HRASVA
+The seventh syllable of the first and third paada must be DEERGHA
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",एवं द्विधाविधो धर्मो द्विधावध्मो विजानताम् लोकवेदविभागेन प्रवृत्तिरप्रवृत्तया,Anuṣṭubh,32.0,1,1,0.7435343265533447
+2708,योगिन्यतीव कुशला खलु चित्रलेखा तस्याः सखी विलिखती तरुणानशेषान् तत्रानिरुद्धमुषया विदितं निशाया मानेष्ट योगबलतो भवतो निकेतात् ॥,"उषाकी एक सखी थी, जिसका नाम चित्रलेखा था वह योगिनी और चित्रकर्म में अत्यन्त निपुण थी उसने समस्त तरुण राजकुमारों का चित्र बनाना आरम्भ किया उन बनाये हुए चित्रों में उषा ने अनिरुद्ध को पहचाना, तब उसके मनोनीत पुरुष अनिरुद्ध को वह अपने योगबल से रात्रि के समय आपके महल से उठा लायी ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",चित्रेक्षमा भवदुषासखि योगिनी सा चित्रे तनूभृतगणानरमन्धयौषा चित्रेषु चानिरुदधं विदुरुच्छयौषा योगप्रभावमथ नक्तमुदीर्य चागाः ॥,Vasantatilakā,56.0,1,1,0.5092369914054871
+1399,रामायणं जनमनोहरमादिकाव्यं ब्रह्मादिभिः सुरवरैरपि संस्तुतं च श्रद्धान्वितः पठति यः शृणुयात्तु नित्यं विष्णोः प्रयाति सदनं स विशुद्धदेहः ॥,"ब्रह्मा आदि सुरश्रेष्ठोंसे प्रशंसित और मनुष्योंके मनको हरनेवाले इस आदिकाव्य रामायणको जो पुरुष नित्यप्रति श्रद्धापूर्वक पढ़ता या सुनता है, वह विशुद्ध शरीर धारणकर भगवान् विष्णुके धामको प्राप्त होता है ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",ब्रह्मादिसूर्यवरशंसितमादिकाव्यं रामायणं नृमनसाहृतमेव नित्यम् श्रद्धावता यदवधातववाच्यमानं शुद्धं वपुः समधिगच्छति विष्णुदेशम् ॥,Vasantatilakā,56.0,1,1,0.791926383972168
+2131,निष्कर्मकर्मदहनो ज्वलनो भवामि निर्दुःखदुःखदहनो ज्वलनो भवामि निर्देहदेहदहनो ज्वलनो भवामि ज्ञानामृतं समरसं गगनोपमोऽहम् ॥,"मैं कर्मरहित हूँ और कर्मोंको जलानेहेतु अग्निरूप हूँ; मैं दु:खरहित हूँ और दुःखोंको जलानेके लिये अग्निरूप हूँ; मैं देहरहित हूँ और देहाभिमानको जलानेके लिये अग्निरूप हूँ मैं ज्ञानरूपी अमृत हूँ, समरस हूँ और आकाशके समान हूँ ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",निष्कर्मकर्मदहनो हि हुताशनोऽहं निर्दुःखदुःखदहनो हि हुताशनोऽहम् निर्देहदेहदहनो हि हुताशनोऽहं ज्ञानामृतं समरसं गगनोपमोऽहम्॥,Vasantatilakā,56.0,1,1,0.8466933965682983
+2370,किं नाम रोदिषि सखे न च ते स्वरूपं किं नाम रोदिषि सखे न च ते विरूपम् किं नाम रोदिषि सखे न च ते वयांसि ज्ञानामृतं समरसं गगनोपमोऽहम् ॥,"हे सखे! तुम किसलिये रुदन करते हो, तुम्हारा स्वरूप नहीं है हे सखे! तुम किसलिये रुदन करते हो, तुम्हारा रूप नष्ट होनेवाला नहीं है हे सखे! तुम किसलिये रुदन करते हो, आयु आदि भी तुम्हारे नहीं हैं मैं ज्ञानरूपी अमृत हूँ, समरस हूँ और आकाशके समान हूँ ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",किं नाम रोदिषि सखे न च ते स्वरूपं किं नाम रोदिषि सखे न च ते वपूपम् किं नाम रोदिषि सखे न च तेऽयुषादि ज्ञानामृतं समरसं गगनोपमोऽहम्॥,Vasantatilakā,56.0,1,1,0.8426584601402283
+1690,अज्ञानपङ्कपरिमग्नमपेतसारं दुःखालयं मरणजन्मजरावसक्तम् संसारबन्धनमनित्यमवेक्ष्य धन्या ज्ञानासिना तदवशीर्य विनिश्चयन्ति ॥,"जो पङ्कमें सने हुए, अज्ञान, निःसार, दुःखरूप, जन्मजरामरणादिसमन्वित, संसारबन्धनको अनित्य देखकर उसको ज्ञानरूपी खड्गसे काटकर आत्मतत्त्वका निश्चय करते हैं, वे पुरुष धन्य हैं ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",ये पङ्कसान्द्रमवबुद्ध्यतयाबुधातं संसारबन्धनमनीच्यविलोक्य धन्याः अज्ञाननिःस्वफलदुःखसमन्वितात्मा जन्माप्ययादिगुणनिश्चयधीरखण्डाः ॥,Vasantatilakā,56.0,1,1,0.6767008304595947
+2427,माया विलासहसितं श्वसितं समीरो जिह्वा जलं वचनमीश शकुन्तपङ्क्तिः सिद्धादयस्स्वरगणा मुखरन्ध्रमग्नि र्देवा भुजाः स्तनयुगं तव धर्मदेवः ॥,"ईश ! आपकी लीला पूर्ण हँसी माया, श्वास वायुदेवता, जिह्वा जल, वचन पक्षिसमूह, षड्ज आदि स्वरसमुदाय सिद्धगण, मुखछिद्र अग्नि, भुजाएँ देवगण तथा स्तनयुगल धर्मदेव हैं ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",माया लिला तव खलु श्वसितोऽनिलेय जिह्वा जलं वचनबैकपकीर्णवीथः षड्जादिसिद्धगणवैरमुखाग्निरेय देवास्तवाङ्गबुजयुग्मवधर्मदेवः ॥,Vasantatilakā,56.0,1,1,0.8597497344017029
+1948,अभ्यागताभिरभितो व्रजसुन्दरीभि र्मुग्धस्मितार्द्रवदनः करुणावलोकी निस्सीमकान्तिजलधिस्त्वमवेक्ष्यमाणो विश्वैकहृद्य हर मे पवनेश रोगान् ॥,चारों ओर से आयी हुई व्रजसुन्दरियों ने देखाआपका मुखारविन्द मुग्ध मुस्कान से आर्द्र है आप करुणामयी दृष्टि से सबको देख रहे हैं तथा असीम कान्ति के महासागर प्रतीत हो रहे हैं विश्व के एकमात्र हृदयहारी रूपवाले पवनेश ! मेरे रोगों को हर लीजिये ॥,Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",आर्द्रं मुखं मुसितमुग्धमयावदृष्ट्या दृष्ट्वा कृपावति विभाव्यवदेहदृष्ट्या कान्त्यास्यमास्यमहसागरमेकवीर्य विश्वैकहृत्पवन वीज हि मे गदानाम् ॥,Vasantatilakā,56.0,1,1,0.6794872283935547
+1254,जाता तदा पशुपसद्मनि योगनिद्रा निद्राविमुद्रितमथाकृत पौरलोकम् त्वत्प्रेरणात् किमिव चित्रमचेतनैर्यद् द्वारैः स्वयं व्यघटि संघटितैः सुगाढम् ॥,"आपके प्रस्थान करते समय भगवती योगनिद्रा ने नन्दगोप के घर में जन्म लिया उसने आपकी प्रेरणा से पुरवासियों को निद्रित करके निश्चेष्ट कर दिया फिर तो जो सुदृढ़ रूप से बंद किये गये थे वे अचेतन दरवाजे स्वयं खुल गये, यह कैसी आश्चर्य की बात है ? ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",योगप्रसिद्धिभवदाथ पुरोहिताना मन्दौघनेन निधया पुरवासिनानाम् नैष्कर्म्यमानमवधास्य भवत्प्रणुन्न स्तब्धावदास्यनिलवास्य विचित्रदारुः ॥,Vasantatilakā,56.0,1,1,0.2485038489103317
+836,वर्षं हिरण्मयसमाह्वयमौत्तराह मासीनमद्रिधृतिकर्मठकामठाङ्गम् संसेवते पितृगणप्रवरोर्यमा यं तं त्वां भजामि भगवन् परचिन्मयात्मन् ॥,"उत्तर दिशा में हिरण्मय नामक वर्ष है उसमें अमृतमन्थन के समय मन्दराचल को धारण करने में निपुण आपकी कच्छपमूर्ति आसीन है, जिसकी पितृगणों में श्रेष्ठ ये अर्यमा नित्य सेवा करते हैं विशुद्धज्ञानस्वरूप भगवन् ! ऐसे आपका मैं भजन करता हूँ ॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",उद्यन्नमाह्य हिरणोपमनामवर्षे मन्दर्यधारणकुले भवदङ्गमासम् यन्मे पितृष्वरमयं सततार्यमास्ते तं तादृशं भवमिमं भजते विशुद्धे ॥,Vasantatilakā,56.0,1,1,0.5181273818016052
+1738,दारिद्र्यदुःखदहनं कमनं सुराणां दीनार्तिदावदहनं दमनं रिपूणाम्‌ दानं श्रियां प्रणमनं भुवनाधिपानां मानं सतां वृषभवाहनमानमामः॥,"दारिद्र्य एवं दुःखका विनाश करनेवाले, देवताओंमें सुन्दर, दीनोंकी पीडाको विनष्ट करनेके लिये दावानलस्वरूप, शत्रुओंका विनाश करनेवाले, समस्त ऐश्वर्य प्रदान करनेवाले, भुवनाधिपोंके प्रणम्य और सत्पुरुषोंके मान्य वृषभवाहन भगवान्‌ शङ्करको हम भलीभाँति प्रणाम करते हैं॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",दारिद्र्यदुःखविनयं सुरसुन्दरं दे दीनार्तिहन्यविलयं दवदानवाहम्‌ शत्रुद्विधुन्नवितविश्ववदानदेवं सत्पूजितं भुवनपूजितमर्च्यमानम्‌॥,Vasantatilakā,56.0,1,1,0.6932804584503174
+1069,रागादिदोषरहितं स्वजनानुरागं वैराग्यशान्तिनिलयं गिरिजासहायम्‌ माधुर्यधैर्यसुभगं गरलाभिरामं वाराणसीपुरपतिं भज विश्चनाथम्‌॥,"जो रागादि दोषोंसे रहित हैं, अपने भक्तोंपर कृपा रखते हैं, वैराग्य और शान्तिके स्थान हैं, पार्वतीजी सदा जिनके साथ रहती हैं, जो धीरता और मधुर स्वभावसे सुन्दर जान पड़ते हैं तथा जो कण्ठमें गरलके चिह्नसे सुशोभित हैं, उन काशीपति विश्वनाथको भज॥",Vasantatilakā,"Objective:
+
+Generate a sanskrit verse in Vasantatilakā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 56 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 14 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), भगण (GLL), जगण (LGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GLL LGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",रागादिदोषरहितं स्वजनस्य देवं वैराग्यशान्तिपदमन्नगिरीस्वयन्दम् धीरं मधुस्वभवमन्नगिराजलाढं काशीपुराधिपतिमन्वभजस्व नाथम्॥,Vasantatilakā,56.0,1,1,0.5125746726989746
+1442,रामानुजं वीक्षण के लिलोलं गोपी गृहीत्वा नवनीतगोलम् आबालकं बालकमाजुहाव गोविन्द दामोदर माधवेति ॥,हाथमे माखन का गोला लेकर मैया यशोदा ने आँखमिचौनी की क्रीडा में व्यस्त बलराम के छोटे भाई कृष्ण को बालकों के बीच से पकड़कर पुकारा ' अरे गोविन्द ! अरे दामोदर ! अरे माधव !',Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",रामानुजं वीक्षणकेलिलोलं गोपी गृहीत्वा नवनीतगोलम् आबालकं बालकमाजुहाव गोविन्द दामोदर माधवेति ॥,Indravajrā,44.0,1,1,0.6454744338989258
+1822,सौराष्ट्रदेशे विशदेऽतिरम्ये ज्योतिर्मयं चन्द्रकलावतंसम्‌ भक्तिप्रदानाय कृपावतीर्णं तं सोमनाथं शरणं प्रपद्ये॥,"जो अपनी भक्ति प्रदान करनेके लिये अत्यन्त रमणीय तथा निर्मल सौराष्ट्र प्रदेश में दयापूर्वक अवतीर्ण हुए हैं, चन्द्रमा जिनके मस्तकका आभूषण है, उन ज्योतिर्लिङ्गस्वरूप भगवान्‌ श्रीसोमनाथकी शरणमें मैं जाता हूँ॥",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",सौराष्ट्रदेशे विशदेऽतिरम्ये ज्योतिर्मयं चन्द्रकलावतंसम्‌ भक्तिप्रदानाय कृपावतीर्णं तं सोमनाथं शरणं प्रपद्ये॥,Indravajrā,44.0,1,1,0.7320666313171387
+6,जीवन्मृतत्वं नियमेन राजन् आद्यन्तवद्यद्विकृतस्य दृष्टम् स्वस्वाम्यभावो ध्रुव ईड्य यत्र तर्ह्युच्यतेऽसौ विधिकृत्ययोगः॥,"राजन् ! तुमने जो जीनेमरनेकी बात कही सो जितने भी विकारी पदार्थ हैं, उन सभीमें नियमितरूपसे ये दोनों बातें देखी जाती हैं; क्योंकि वे सभी आदिअन्तवाले हैं  यशस्वी नरेश ! जहाँ स्वामी सेवकभाव स्थिर हो, वहीं आज्ञापालनादिका नियम भी लागू हो सकता है ॥",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",यत् त्वं प्रवास्त्वं मरणावुभावं तद् दृश्यतेऽस्मिन्नवधूतवस्तु याद्यन्तवस्त्वस्ति नियं यथावत् स्वस्था नियोगस्तदवस्थितेऽपि ॥,Indravajrā,44.0,1,1,0.4085645079612732
+2415,राजा प्रगल्भं कुरुते मनुष्यं राजा कृशं वै कुरुते मनुष्यम् राजाभिपन्नस्य कुतः सुखानि राजाभ्युपेतं सुखिनं करोति ॥,राजा मनुष्यको धृष्ट एवं सबल बनाता है और राजा ही उसे दुर्बल कर देता है राजाके रोषका शिकार बने हुए मनुष्यको कैसे सुख मिल सकता है? राजा अपने शरणागतको सुखी बना देता है,Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",राजा बलीभूतमविष्मतात्मा राजा विकर्वस्तु बलावहात्माम् रोषागमिष्ठो विफलो नरात्मा राजा शरण्यस्य सुखाय कारी,Indravajrā,44.0,1,1,0.5572587847709656
+563,ता हासयामास सुधैर्ययुक्ता स्तैस्तैरुपायैः परिहासशीलः चेष्टानुकारैर्हसितानुकार लीलानुकारैरपरैश्च धीमान् ॥,"परिहास शील बुद्धिमान् नारदजी किसीकी चेाओंका, किसीकी हँसीका और किसीकी लीलाओंका अनुकरण करके तथा अन्य प्रकारके दूसरे दूसरे उपायोंद्वारा उन अत्यन्त धैर्यशालिनी देवियोंको भी हँसा देते थे॥",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",कस्याञ्चिताक्रोशमुदाहसं च कस्याञ्च लीलाश्रमसाधनं च अन्यैरुपायैरपि देवदाता हासासमासाद्य बुधोऽतिधीराम्॥,Indravajrā,44.0,1,1,0.5201137661933899
+1430,कालेन कृष्णाश्च सिताश्च रात्र्यः कालेन चन्द्रः परिपूर्णबिम्बः नाकालतः पुष्पफलं द्रुमाणां नाकालवेगाः सरितो वहन्ति,"समयसे ही अँधेरी और उजेली रातें होती हैं, समयसे ही चन्द्रमाका मण्डल परिपूर्ण होता है, असमयमें वृक्षोंमें फल और फूल भी नहीं लगते हैं और न असमयमें नदियाँ ही वेगसे बहती हैं",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",कालेन तम्यां दिनरात्रियां च कालेन पूर्णो हिमचन्द्रमण्डः नाकालिके वृक्षफलं च पुष्पं नाकालिका वेगवतो नदीयाः,Indravajrā,44.0,1,1,0.7551612854003906
+415,देहेन्द्रियप्राणमनोऽभिमानो जीवोऽन्तरात्मा गुणकर्ममूर्तिः सूत्रं महानित्युरुधेव गीतः संसार आधावति कालतन्त्रः ॥,"उद्धवजी ! देह, इन्द्रिय, प्राण और मन में स्थित आत्मा ही जब उनका अभिमान कर बैठता हैउन्हें अपना स्वरूप मान लेता हैतब उसका नाम 'जीव' हो जाता है उस सूक्ष्मातिसूक्ष्म आत्मा की मूर्ति है गुण और कर्मों का बना हुआ लिङ्गशरीर उसे ही कहीं सूत्रात्मा कहा जाता है और कहीं महत्तत्त्व उसके और भी बहुतसे नाम हैं वही कालरूप परमेश्वर के अधीन होकर जन्म मृत्युरूप संसार में इधरउधर भटकता रहता है ॥",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",देहेन्द्रियप्राणमनो5मिमानो जीवो भवेदात्मविलक्षणात्मा सूक्ष्मातिसूक्ष्मो गुणकर्मलिङ्गः सूत्रं महानित्युरुधेव कालः ॥,Indravajrā,44.0,1,1,0.584357500076294
+351,श्रीकृष्ण राधावर गोकुलेश गोपाल गोवर्धन नाथ विष्णो जिह्वे पिबस्वामृतमेतदेव गोविन्द दामोदर माधवेति ॥,हे जिह्वे ! तू 'श्रीकृष्ण ! राधारमण ! व्रजराज ! गोपाल ! गोवर्धन ! नाथ ! विष्णो ! गोविन्द ! दामोदर ! माधव !' इस नामामृतका निरन्तर पान करती रह,Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",श्रीकृष्ण राधारमण व्रजेश गोपाल गोवर्धन नाथ विष्णो जिह्वे पिबस्वामृतमेतदेव गोविन्द दामोदर माधवेति ॥,Indravajrā,44.0,1,1,0.8612910509109497
+2539,सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ॥ वेदैश्च सर्वैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम् ॥,"अर्थ हे अर्जुन ! संपूर्णप्राणियों के हृदय में विराजमान हूँ और मेरे से ही संपूर्ण प्राणियों के स्मृति, ज्ञान और ज्ञानका नाश होता है, और संपूर्ण वेदों करके मैं ही जानने योग्य हूँ और मैं ही संपूर्ण वेदांतशास्त्र का रचनेवाला हूँ और मैं ही वेदांतशास्त्र का जानने वाला हूँ ॥",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमविद्यमोऽहम् वेदैश्च सर्वैरहमेव वेद्यो वेदांतशास्त्रस्य च वेदवान्ऽहम् ॥,Indravajrā,44.0,1,1,0.7494137287139893
+460,वाक्यं तु यो नाद्रियतेऽनुशिष्टः प्रत्याह यश्चापि नियुज्यमानः प्रज्ञाभिमानी प्रतिकूलवादी त्याज्यः स तादृक् त्वरयैव भृत्यः ॥,"जो सेवक स्वामी के आज्ञा देने पर उनकी बात का आदर नहीं करता, किसी काम में लगाए जाने पर इनकार कर जाता है, अपनी बुद्धि पर गर्व करने और प्रतिकूल बोलनेवाले उस भृत्य को शीघ्र ही त्याग देना चाहिए ॥",Indravajrā,"Objective:
+
+Generate a sanskrit verse in Indravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: तगण (GGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: GGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",यः स्वामिनाज्ञावचितं वचोऽस्य नाद्रीयते कार्यविधेयमास्त्रम् बुद्ध्यात्मदर्पी विपथाभिधाता त्याज्यः स तादृक् त्वरितैव भृत्यः ॥,Indravajrā,44.0,1,1,0.7693445086479187
+2388,सदैव मुक्तोऽहमचिन्त्यशक्तिमा नतीन्द्रियज्ञानमविक्रयात्मकः अनन्तपारोऽहमहर्निशं बुधै र्विभावितोऽहं हृदि वेदवादिभिः ॥,"मैं सदा ही मुक्त, अचिन्त्यशक्ति, अतीन्द्रिय, ज्ञानस्वरूप, अविकृतरूप और अनन्त पार हूँ वेदवादी पण्डितजन अहर्निश मेरा हृदयमें चिन्तन करते हैं ॥",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",सदैव मुक्तोऽहमचिन्त्यशक्तिमा ततीन्द्रियज्ञानमयोऽविकारवान् अनन्तपारोऽहमहर्निशं बुधै विधेव वेदाभिमतो हृदी स्मृतः ॥,Vaṃśastha,48.0,1,1,0.785415768623352
+193,वरप्रदानं ह्यनुचिन्त्य पार्थियो हुताग्निहोत्रः कृतजप्यमङ्गलः दिशं तथैन्द्रीमभितः प्रपेदिवान् कृताञ्जलिर्धर्ममुपाहयच्छनैः ॥,तत्पश्चात् राजा युधिष्ठिर अग्निहोत्र जय और मङ्गलपाठ करके धर्मराजके दिये हुए वरदानका चिन्तन करते हुए पूर्व दिशा की ओर चले और हाथ जोड़कर धीरे धीरे धर्मराजका स्मरण करने लगे ॥,Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",अथाग्निहोत्रं जयमङ्गलं पठन् वरान्वितानं विदधीय चिन्तयन् पुरोदिशं प्राप्य युधिष्ठिरो नृपः कृताञ्जलिः स्मैरमुवाच धर्मपात्,Vaṃśastha,48.0,1,1,0.7486242651939392
+1518,इतीदमुक्तं वृजिनाभिसंहितं न चैतदेवं पुरुषः समाचरेत् परप्रयुक्ते न कथं विभावये दतो मयोक्तं भवतो हितार्थिना॥,"'यह जो मैंने शत्रुके प्रति पापपूर्ण बर्तावका उपदेश किया है, इसे समर्थ पुरुष सम्पत्तिके समय कदापि आचरणमें न लावे परंतु जब शत्रु ऐसे ही बर्तावोंद्वारा अपने ऊपर संकट उपस्थित कर दे, तब उसके प्रतीकारके लिये वह इन्हीं उपायोंको काममें लानेका विचार क्यों न करे, इसीलिये तुम्हारे हितकी इच्छासे मैंने यह सब कुछ बताया है'",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",यदेतदुक्तं मयि पापकृत्यया न यत्प्रयुक्तं प्रविभागवीयसा तथाविधात्माप्रविधं च शत्रवा निपात्यमाने विधिधीय वीयसे,Vaṃśastha,48.0,1,1,0.4140429496765136
+69,†वनेऽपि दोषाः प्रभवन्ति रागिणांगृहेऽपि पञ्चेन्द्रियनिग्रहस्तपः अकुत्सिते कर्मणि यः प्रवर्ततेनिवृत्तरागस्य गृहं तपोवनम् ॥,रागीको वनमें भी दोषोंकी जागृति हो जाती है औरघरमें रहकर भी पाँचों इन्द्रियोंका संयम किया जाय तो वह तप हीहै जो निर्दोष कर्ममें प्रवृत्त होता है उस विरक्त पुरुषके लिये घर भीतपोवन ही है ॥,Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",वनेऽपि रागी भवदोषबोधवान् गृहेऽपि रक्तं पचयेन्द्रियाणि वै तपस्तदैवं विगतागमे विधौ गृहं विरक्तस्य तपोवनं भवेत् ॥,Vaṃśastha,48.0,1,1,0.6357073187828064
+2246,भवन्तु पापानि कथं तु निष्कृते कृतेऽपि भो दण्डनमस्ति पण्डिताः न निष्कृतिः किं विदिता भवादृशा मिति प्रभो त्वत्पुरुषा बभाषिरे,"प्रभो ! तब आपके पार्षदों ने उन्हें यों उत्तर दिया 'ओ दण्डनीति के पण्डितो ! इसके बहुतसे पापकर्म हों, परंतु उनका प्रायश्चित्त कर लेने पर भी इसे कैसे दण्ड दिया जा सकता है ? क्या तुमजैसे यमदूतों को प्रायश्चित्त का ज्ञान नहीं है ?' ॥",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",उतेन ते तत्र पदाग्रजा हि वै प्रभो बहुस्पापमिदं कथं दधे प्रयाति चित्ते यमदूतवत्मये न वेद यत्प्रायशितं यथा त्वयम् ॥,Vaṃśastha,48.0,1,1,0.5015367269515991
+245,महीरुहोर्मध्यगतो बतार्भको हरेः प्रभावादपरिक्षतोऽधुना इति ब्रुवाणैर्गमितो गृहं भवान् मरुत्पुराधीश्वर पाहि मां गदात् ॥,"तब नन्दादि गोप 'अहो ! कैसा आश्चर्य है ! इस समय यह बालक दोनों वृक्षों के बीच में पड़ गया था, परंतु इसे कोई चोट नहीं लगीयह श्रीहरि की ही कृपा है 'यों कहते हुए आपको घर ले गये मरुत्पुराधीश्वर ! रोगसे मेरी रक्षा कीजिये ॥",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",अहो बभाषे कतमं विभावितं बभौ विभेदे वननाथ बालकः न चैव विद्धः कतमं हरीप्रभो भवत्पदं त्वां मुमुखे मरुद्विधौ ॥,Vaṃśastha,48.0,1,1,0.4114532470703125
+2563,भिया प्रियालोकमुपात्तवाससं पुरो निरीक्ष्यापि मदान्धचेतसौ इमौ भवद्भक्त्युपशान्तिसिद्धये मुनिर्जगौ शान्तिमृते कुतः सुखम् ॥,"नारदजी को देखकर युवतियों ने शापभय से डर कर तुरंत ही अपनाअपना वस्त्र धारण कर लिया; परंतु इन दोनों का चित्त तो मद से अंधा हो गया था, अतः मुनि को सामने देखकर भी इन्होंने अपने कपड़े नहीं पहने तब नारदमुनि ने भगवद्भक्ति तथा उपशान्ति की सिद्धि के लिये उन्हें शाप दे दिया; क्योंकि शान्ति के बिना सुख कहाँ ? ॥",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",निरीक्ष्य नारद्युवतीभिराशुभं निवस्य वस्त्रं मदधूतचेतसी मुनिं ददर्शावि न चेहवस्त्रभू गदौ मुनिः शापमदादुपाशमी॥,Vaṃśastha,48.0,1,1,0.5514833331108093
+855,ततो दुरात्मा सुहृदा निवेदितं वचः सुधर्म्यं प्रतिगृह्य रावणः गृहं जगामाशु शुचा विमूढधीः पुनः सभां च प्रययौ सुहृद्वृतः ॥,तदनन्तर दुरात्मा रावण अपने बन्धुके कहें हुए धर्मानुकूल वाक्योंको ग्रहणकर शोकसे मूढबुद्धि हो तुरंत अपने घर गया और फिर दूसरे दिन अपने बन्धु बान्धवोंके साथ सभामें आया ॥,Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",ततो दुरात्मा वचनं स्वबन्धुखी मुपास्य धर्म्यं प्रतिगृह्य शोकमुः त्वराद् गृहं प्राप्य सुबन्धुवारिधी मुपागमत् सोऽथ सभां प्रवागमात् ॥,Vaṃśastha,48.0,1,1,0.7250622510910034
+458,अपूर्वनानारसभावनिर्भर प्रबुद्धया मुग्धविदग्धलीलया क्षणाणुवत्क्षिप्तपरादिकालया प्रहर्षयन्तं महिषीं महाभुजम् ॥,"जो नित्य नूतन नाना प्रकार के रसों तथा भावोंसे परिपूर्ण एवं विकसित हैंऔर जिनमें ब्रह्मादिकोंकी आयु भी क्षणमात्र कालके अणुभागके समान बीतजाती है, ऐसी चातुर्यपूर्ण मोहिनी लीलाओंसे अपनी महारानी लक्ष्मी जीको आनन्दित करते हुए, आप विशाल बाहुओंसे युक्त होकर शोभा पारहे हैं ॥",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",नवद्विधाभावरसप्रवृद्धया विधाधिराजुष्युपमक्षणाशया च लीलया त्वं महिपालकान्दनां विभावयन्नुद्धवलाञ्छलाङ्गवान् ॥,Vaṃśastha,48.0,1,1,0.3518719673156738
+1546,त्वया कुरूणां वर यत् प्रचोदितं भवाभवस्येह परं निदर्शनम् तदद्य सर्वं परिकीर्तितं मया परीक्ष्य तत्त्वं परिगन्तुमर्हसि,"कुरुश्रेष्ठ युधिष्ठिर! तुमने जो अभ्युदयपराभवका लक्षण पूछा था, वह सब मैंने आज यह उत्तम दृष्टान्त देकर बता दिया तुम्हें स्वयं सोचविचारकर उसकी यथार्थताका निश्चय करना चाहिये",Vaṃśastha,"Objective:
+
+Generate a sanskrit verse in Vaṃśastha meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 48 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 12 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by रगण (GLG).
+The complete pattern for each pāda is: LGL GGL LGL GLG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",यदाभ्युदेयावधमङ्गलक्षणं मया समाख्यातमिदं समुद्यमे तदर्थवस्तुत्वमसावधीयथा यथावदर्थस्य कुरूत्तमस्तव,Vaṃśastha,48.0,1,1,0.5599427223205566
+113,सुपुण्यशीला हि भवन्ति पुण्या नराधमाः पापकृतो भवन्ति नरोऽनुयातस्त्विह कर्मभिः स्वै ततः समुत्पद्यति भाषितस्तैः ॥,पुण्यात्मा मनुष्य पुण्यकमोंका अनुदान करते हैं और नीच मनुष्य पापर्ने प्रवृत्त होते हैं यहाँ अपने किये हुए कर्म मनुष्यका अनुसरण करते हैं और उनसे प्रभावित होकर यह दूसरा जन्म धारण करता है ॥,Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",पुनीयकं पुण्यविधं नराणां नराधमास्तप्यविधं प्रवर्ते कृतं विधेयात्मविधं नराणां तदन्वितो जन्मविधं बिभर्ति ॥,Upendravajrā,44.0,1,1,0.5490039587020874
+1959,तदैवमात्मन्यवरुद्धचित्तो न वेद किञ्चिद् बहिरन्तरं वा यथेषुकारो नृपतिं व्रजन्त मिषौ गतात्मा न ददर्श पार्श्वे ॥,"इस प्रकार जिसका चित्त अपने आत्मामें ही स्थिर निरुद्ध हो जाता है, उसे बाहर भीतर कहीं किसी पदार्थका भान नहीं होता मैंने देखा था कि एक बाण बनानेवाला कारीगर बाण बनानेमें इतना तन्मय हो रहा था कि उसके पाससे ही दलबलके साथ राजाकी सवारी निकल गयी और उसे पतातक न चला ॥",Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",तदैवमात्मन्यवरुद्धचित्तो न वेद किञ्चिद् बहिरन्तरं वै यथेषुकारो नृपतिं व्रजान्त मिषौ गतात्मा न ददर्श पार्श्वे ॥,Upendravajrā,44.0,1,1,0.5306974649429321
+65,ननु प्रपन्नः सकृदेव नाथ तवाहमस्मीति च याचमानः तवानुकम्प्यः स्मरतः प्रतिज्ञां मदेकवर्जं किमिदं व्रतं ते ॥,"हे नाथ ! एक बार भी जो आपकी शरण में आकर 'मैं तुम्हारा हूँ' ऐसा कहकर याचना करता है, वह अपनी प्रतिज्ञाको सदा स्मरण रखनेवालेआपका कृपापात्र बन जाता है; परन्तु क्या आपकी यह प्रतिज्ञा एकमात्रमुझको ही छोड़कर प्रवृत्त होती है ॥",Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",अहं तवास्मीत्यवदेत्ययाचेद् भवत्प्रपन्नो भवता कृतान्यः स्मृतावधानं प्रतिजानमात्रः किमेव मेऽन्यत्तरतो विधीयः ॥,Upendravajrā,44.0,1,1,0.4992386400699615
+2882,दिनावसानेऽथ सरोजयोनिः सुषुप्तिकामस्त्वयि सन्निलिल्ये जगन्ति च त्वज्जठरं समीयुस्तदेदमेकार्णवमास विश्वम् ॥,"तदनन्तर दिन की समाप्ति के समय जब कमलयोनि ब्रह्मा को शयन करने की इच्छा हुई, तब वे आप नारायण में विलीन हो गये फिर तो उनके साथ ही सारे लोक आपके उदर में समा गये उस समय यह विश्व एकार्णव मात्र शेष रह गया ॥",Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",ततो दिनान्ते शयनेन काङ्क्ष नवोत्पलाङ्को विलयं भवाङ्गे ततो भवत्त्वन्निलये पुनस्ते तलोकनीतस्त्वदुदर्भुवाङ्गे ॥,Upendravajrā,44.0,1,1,0.4899904727935791
+211,अकारणायाखिलकारणाय नमो महाकारणकारणाय नमोऽस्तु कालानललोचनाय कृतागसं मामव विश्चमूते॥,"जिनका कोई कारण नहीं है, पर जो स्वयं संसारके कारण एवं महाकारणके भी कारण हैं, उन्हें मैं नमस्कार करता हूँ, कालाग्निको नेत्रमें धारण करनेवाले शिवको नमस्कार करता हूँ, हे विश्वमूर्ते! मैं कृतापराध हूँ, मेरी रक्षा कीजिये॥",Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",नमामि हेतुंस्वयमेव हेतुं नमामि कालाग्निनयेक्षमेयम् नमामि विश्वात्मकमेव हेतुं कृतागसं मामव विश्वमूर्ते॥,Upendravajrā,44.0,1,1,0.6475877165794373
+1813,स तेन कोपेन विदद्यमानः करं करेणाभिनिपीय वीरः विनिःश्वसत्युष्णमतीव घोरं दहन्निवेमान् मम पुत्रपौत्रान् ॥,उस क्रोधसे जलते हुए वीरवर भीमसेन हाथसे हाथ मलकर इस प्रकार अत्यन्त भयंकर गर्मगर्म साँस खींच रहे होंगे मानो मेरे इन पुत्र और पौत्रोंको अभी भस्म कर डालेंगे,Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",करे करेणाथ मलन्विताड्य स्त्वमन्ददीप्तोऽथ बलोच्चकारः अतीव घोरं व्रव सश्वसाय ममात्मजान्पौत्रमयं दहीति,Upendravajrā,44.0,1,1,0.510104238986969
+693,नमामि कारुण्यकरं भवस्य भयंकरं वाऽपि सदा नमामि नमामि दातारमभीप्सितानां नमामि सोमेशमुमेशमादौ॥,करुणा करनेवाले भगवान्‌ शिवको प्रणाम करता हूँ तथा संसारको भय देनेवाले भगवान्‌ भूतनाथको सर्वदा नमस्कार करता हूँ मनोवाञ्छित फलोंके दाता महेश्वरको प्रणाम करता हूँ भगवती उमाके स्वामी श्रीसोमनाथको नमस्कार करता हूँ॥,Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",नमामि देवं करुणं शिवं तं नमामि भूतं भयदं भवान्तम्‌ नमामि देवं फलदं महेशं नमामि देवीं वरवालमीशम्‌॥,Upendravajrā,44.0,1,1,0.6773666739463806
+2630,तदेतदम्भोरुहकुड्मलं ते कलेवरात्तोयपथे प्ररूढम् बहिर्निरीतं परितः स्फुरद्भिः स्वधामभिर्ध्वान्तमलंन्यकृन्तत् ॥,वह कमल का कुड्मल उस जलावृत प्रदेश में आपके शरीर से अङ्कुरित होकर जल के बाहर निकला तत्पश्चात् उसने चतुर्दिक् चमकते हुए अपने तेजःपुञ्ज से अन्धकार का पूर्णतः विनाश कर दिया ॥,Upendravajrā,"Objective:
+
+Generate a sanskrit verse in Upendravajrā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: जगण (LGL), तगण (GGL), जगण (LGL), followed by two Guru (GG) syllables.
+The complete pattern for each pāda is: LGL GGL LGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",कुशेशयस्ते जलदेशवारे भवत्तनुत्वन्न जलात्परागाः चतुर्दिशं तेज्यविलासवीर्य स्तमोविनाशं विदधे स तेजः ॥,Upendravajrā,44.0,1,1,0.5878063440322876
+1584,गुणविगुणविभागो वर्तते नैव किंचित् रतिविरतिविहीनं निर्मलं निष्प्रपंचम् ॥ गुणविगुणविहीनं व्यापकं विश्वरूपं कथमहमिह वन्दे व्योमरूपं शिवं वै ॥,अबधूत बोला जिसमें गुण और अबगुण का विभाग नहीं हैं जिसमें कुछ प्रीति और द्वेष नहीं हैं वह शुद्ध माया से रहित है गुण और अवगुण से हीन है व्यापक है सब विश्व उसीका रूप है ऐसे शून्यरूप शिवको किस प्रकार बंदना करूं ॥,Mālinī,"Objective:
+
+Generate a sanskrit verse in Mālinī meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 60 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 15 syllables.
+The pattern of syllables in every pāda must be: नगण (LLL), नगण (LLL), मगण (GGG), यगण (LGG), followed by यगण (LGG). A caesura (yati) occurs after the 8th syllable.
+The complete pattern for each pāda is: LLL LLL GGG LGG LGG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",गुणविगुणविभागो वर्तते नैव किञ्चि द्गुणविगुणविरह्यः शुद्धमायाविरह्यः विगुणविगुणहीनो व्यापको विश्वरूपः कथमहमिब शून्यं बन्धनीयं शिवं वै ॥,Mālinī,60.0,1,1,0.8242237567901611
+2436,विषम विषयमा गैंर्गच्छतोऽनच्छबुद्धेः प्रतिपदमभियातो मृत्युरप्येष विद्धि हितसुजन गुरुक्त्या गच्छतः स्वस्य युक्त्या प्रभवति फलसिद्धिः सत्यमित्येव विद्धि ॥,"विषयरूपी विषम मार्ग में चलनेवाले मलिनबुद्धिको पदपदपर मृत्यु आती है ऐसा जानो और यह भी बिल्कुल ठीक समझो कि हितैषी, सज्जन अथवा गुरुके कथनानुसार अपनी युक्तिसे चलनेवालेको फलसिद्धि हो ही जाती है",Mālinī,"Objective:
+
+Generate a sanskrit verse in Mālinī meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 60 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 15 syllables.
+The pattern of syllables in every pāda must be: नगण (LLL), नगण (LLL), मगण (GGG), यगण (LGG), followed by यगण (LGG). A caesura (yati) occurs after the 8th syllable.
+The complete pattern for each pāda is: LLL LLL GGG LGG LGG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",विषम विषयमार्गैर्गच्छतोऽनच्छबुद्धेः पदपदमभियातो मृत्युरित्येव विद्धि हितसुजनगुरुक्त्या गच्छतः स्वस्य युक्तेः फलविधिधुरवाप्तिः सत्यमित्येव विद्धि ॥,Mālinī,60.0,1,1,0.7239912152290344
+2845,करचरणकृतं वाक्कायजं कर्मजं वा श्रवणनयनजं वा मानसं वाऽपराधम्‌ विहितमविहितं वा सर्वमेतत्‌ क्षमस्व जय जय करुणाब्धे श्रीमहादेव शम्भो॥,"हाथोंसे, पैरोंसे, वाणीसे, शरीरसे, कर्मसे, कर्णोंसे, नेत्रोंसे अथवा मनसे भी जो अपराध किये हों, वे विहित हों अथवा अविहित, उन सबको हे करुणासागर महादेव शम्भो! क्षमा कीजिये आपकी जय हो, जय हो॥",Mālinī,"Objective:
+
+Generate a sanskrit verse in Mālinī meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 60 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 15 syllables.
+The pattern of syllables in every pāda must be: नगण (LLL), नगण (LLL), मगण (GGG), यगण (LGG), followed by यगण (LGG). A caesura (yati) occurs after the 8th syllable.
+The complete pattern for each pāda is: LLL LLL GGG LGG LGG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",करचरणकृतं वाक्कायजं कर्मजं वा श्रवणनयनजं वा मानसं वापराधम्‌ विहितमविहितं वा सर्वमेतत्‌ क्षमस्व जय जय करुणाब्धे श्रीमहादेव शम्भो॥,Mālinī,60.0,1,1,0.8376914262771606
+2226,यस्त्वन्यः कर्मयोगस्तव भजनमयस्तत्र चाभीष्टमूर्तिं हृद्यां सत्त्वैकरूपां दृषदि हृदि मृदि क्वापि वा भावयित्वा पुष्पैर्गन्धैर्निवेद्यैरपि च विरचितैः शक्तितो भक्तिपूतै र्नित्यं वर्यां सपर्यां विदधदयि विभो त्वत्प्रसादं भजेयम् ॥,"अयि विभो ! सकाम अनुष्ठान से भिन्न जो दूसरा आपका भजनमय कर्मयोग है, उस मार्ग में मैं पत्थर, मिट्टी अथवा हृदयकहीं भी अपने इष्टदेव की शुद्ध सत्त्वमयी मनोहर मूर्ति की कल्पना करके भक्तिभावपूर्वक यथाशक्ति सम्पादित पुष्पगन्धनैवेद्य आदि सामग्रियोंद्वारा नित्य उत्तम पूजा का अनुष्ठान करता हुआ आपके कृपाप्रसाद का भागी बनूँ ॥",Sragdharā,"Objective:
+
+Generate a sanskrit verse in Sragdharā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 84 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 21 syllables.
+The pattern of syllables in every pāda must be: मगण (GGG), रगण (GLG), भगण (GLL), नगण (LLL), followed by three यगण (LGG LGG LGG). A caesura (yati) occurs at every 7th syllable.
+The complete pattern for each pāda is: GGG GLG GLL LLL LGG LGG LGG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",पाषाणेन्मृत्कलाम्नो हृदि विधुवदधीष्टेव देवे स्वकामं शुद्धं सत्त्वात्मकं ते वपुषमनुभजन् भक्तिभावेन यत्नात् नित्यं पूजां समुद्यं सुकुतितमवहो गन्धनैवेद्यसम्भः सोऽहं भूयां विभो त्वां सकरमभजनाद्योगभिन्ने पथौ ते ॥,Sragdharā,84.0,1,1,0.6862359046936035
+1617,तत्ते प्रत्यग्रधाराधरललितकलायावलीकेलिकारं लावण्यस्यैकसारं सुकृतिजनदृशां पूर्णपुण्यावतारम् लक्ष्मीनिश्शङ्कलीलानिलयनममृतस्यन्दसन्दोहमन्तः सिञ्चत् सञ्चिन्तकानां वपुरनुकलये मारुतागारनाथ ॥,"मारुतागारनाथ ! नूतन जलधर तथा केरावके पुष्पसमूहके जिसका अत्यन्त मनोहर श्यामल वर्ण हैं, जो लावण्यका एकमात्र सार, सुकृती जनोंके नेत्रोंके लिये समस्त पुण्योंका अवतार, लक्ष्मीकी निःशङ्क लीलास्थली, अमृतनिर्झर का समूह तथा ध्यानरत उपासकों के हृदय को आनन्दरस से सोचनेवाला है, आपके उस शुद्ध सत्त्वमय श्रीविग्रह का मैं ध्यान करता हूँ ॥",Sragdharā,"Objective:
+
+Generate a sanskrit verse in Sragdharā meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 84 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 21 syllables.
+The pattern of syllables in every pāda must be: मगण (GGG), रगण (GLG), भगण (GLL), नगण (LLL), followed by three यगण (LGG LGG LGG). A caesura (yati) occurs at every 7th syllable.
+The complete pattern for each pāda is: GGG GLG GLL LLL LGG LGG LGG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",नूताब्दास्येन्दुसान्द्रं कुसुमगुणमयं नूतवर्णं मनोज्ञं लावण्यैकस्य सारं सकृतजननयाः सर्वपुण्यावतारम् लक्ष्मीःशङ्काविलासं सुधयुगमय गूढध्युयासाधितात्मा त्वद्भावं शुद्धसत्त्वं मरुदगृहपते ध्यायतेऽहं वपुष्मे ॥,Sragdharā,84.0,1,1,0.6608160734176636
+1786,त्वदन्यस्मादिच्छाविषयफललाभे न नियम स्त्वमर्थानामिच्छाधिकमपि समर्था वितरणे इति प्राहुः प्राञ्चः कमलभवनाद्यास्त्वयि मन स्त्वदासक्तं नक्तं दिवमुचितमीशानि कुरु तत् ॥,"हे ईशानि! तुमसे अन्य किसी देवतासे मनोवाञ्छित फल प्राप्त हो ही जाय, ऐसा नियम नहीं है, परन्तु तुम तो पुरुषोंको उनकी इच्छासे अधिक वस्तु भी देनेमें समर्थ हो इस प्रकार ब्रह्मादि प्राचीन पुरुष कहा करते हैं इसलिये अब मेरा मन रातदिन तुममें ही लगा रहता है, अब तुम जो उचित समझो करो ॥",Śikhariṇī,"Objective:
+
+Generate a sanskrit verse in Śikhariṇī meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 68 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 17 syllables.
+The pattern of syllables in every pāda must be: यगण (LGG), मगण (GGG), नगण (LLL), सगण (LLG), भगण (GLL), followed by a Laghu (L) and a Guru (G). A caesura (yati) occurs after the 6th syllable.
+The complete pattern for each pāda is: LGG GGG LLL LLG GLL LG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",फलं मानेयानं विधिवसितरन्यन्यसुरतः फलं त्वन्नामीषामधिकमपि दातुं विभवसि इति ब्रूहुर्ब्रह्माद्यपुरुषनिकामं पुरतनाः मनो मे त्वन्न्यासे दिवसरति यत्क्ष्यात्मविधुये ॥,Śikhariṇī,68.0,1,1,0.7072687149047852
+1453,त्वदीयं सौन्दर्यं निरतिशयमालोक्य परया भियैवासीद्गङ्गा जलमयतनुः शैलतनये तदेतस्यास्तस्माद्वदनकमलं वीक्ष्य कृपया प्रतिष्ठामातन्वन्निजशिरसिवासेन गिरिशः ॥,"हे शैलनन्दिनि ! आपके सर्वोत्कृष्ट सौन्दर्यको देखकर अत्यन्त भयके कारण ही गङ्गाजीने जलमय शरीर धारण कर लिया, इससे गङ्गाजीके दीन मुखकमलको देखकर दयावश शङ्करजी उन्हें अपने सिरपर निवास देकर उनकी प्रतिष्ठा बढ़ाते हैं ॥",Śikhariṇī,"Objective:
+
+Generate a sanskrit verse in Śikhariṇī meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 68 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 17 syllables.
+The pattern of syllables in every pāda must be: यगण (LGG), मगण (GGG), नगण (LLL), सगण (LLG), भगण (GLL), followed by a Laghu (L) and a Guru (G). A caesura (yati) occurs after the 6th syllable.
+The complete pattern for each pāda is: LGG GGG LLL LLG GLL LG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",विभात्यन्निस्सौन्दर्यमभिविलसत्त्वां नगवती जलाकारं भीत्या दधदववदेहं वननया दयालुः शैलन्दे तनुमुखपदाम्भोजमपिदा शिरोऽस्मिन् प्रस्थानं वितनुत इहासावतितमः ॥,Śikhariṇī,68.0,1,1,0.4940688610076904
+851,"जातोऽरिष्टः कष्टकासारवासी, यस्मात् केशी मृत्युवेशी वभूव व्योमः प्राप व्योमतामेव सद्यः, सोऽयं कृष्णोदेववृन्दै र्ववन्दे ॥","जिनसे अरिष्टासुर कष्टरूप जलाशय वासी हुआ केशीने मृत्य को वरणकिया, व्योमासुर भी सद्य ही व्योमत्व प्राप्त हुआ उन कृष्ण की वन्दना देवगणोंने की ",Śālinī,"Objective:
+
+Generate a sanskrit verse in Śālinī meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 44 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 11 syllables.
+The pattern of syllables in every pāda must be: मगण (GGG), तगण (GGL), तगण (GGL), followed by two Guru (GG) syllables. A caesura (yati) occurs after the 4th syllable.
+The complete pattern for each pāda is: GGG GGL GGL GG.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",कष्टार्च्छायं यत्कुलाशायवासी मृत्यो वर्णीयः कृतीनेन सद्यः व्योमाप्यस्मै व्योमता लब्धदृष्टा देवैः कृष्णो वन्दितोऽभूत् तदानीम्,Śālinī,44.0,1,1,0.6307651996612549
+1565,आप्तोक्तिं खननं तथोपरिशिलाद्युत्कर्षणं स्वीकृतिं निक्षेपः समपेक्षते न हि बहिः शब्दैस्तु निर्गच्छति तद्वद्ब्र ह्मविदोपदेशमननध्यानादिभिर्लभ्यते मायाकार्यतिरोहितं स्वममलं तत्त्वं न दुर्युक्तिभिः,"प्रथम किसी विश्वसनीय पुरुषके कथनकी, और फिर पृथिवीको खोदने, कंकड़ पत्थर आदिको हटाने तथा स्वीकार करनेकी आवश्यकता होती है— कोरी बातोंसे वह बाहर नहीं निकलता, उसी प्रकार समस्त मायिकप्रपञ्चसे शून्य निर्मल आत्मतत्त्व भी ब्रह्मवित् गुरुके उपदेश तथा उसके मनन और निदिध्यासनादिसे ही प्राप्त होता है, थोथी बातोंसे नहीं",Śārdūlavikrīḍita,"Objective:
+
+Generate a sanskrit verse in Śārdūlavikrīḍita meter based on a given meaning or theme while strictly following the metrical (?and rhyme) rules.
+
+Rules of Chandas:
+Syllable Rules:
+LAGHU vowels: अ, इ, उ, ऋ, ऌ
+GURU vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+HRASVA vowels: अ, इ, उ, ऋ, ऌ
+DEERGHA vowels: आ, ई, ऊ, ॠ, ॡ, ए, ऐ, ओ, औ
+Syllable is marked laghu, guru and hrasva, deergha based on the vowel it contains.
+Syllable containing anusvāra(""ं"") or visarga(""ः"") is always marked as guru.
+Syllable that is followed by a conjunct consonant (saṁyuktākṣara)
+is always marked guru.
+
+Verse Rules:
+The verse contains 76 syllables (akṣaras) and 4 pādas (lines) in total, with each pāda containing 19 syllables.
+The pattern of syllables in every pāda must be: मगण (GGG), सगण (LLG), जगण (LGL), सगण (LLG), तगण (GGL), तगण (GGL), followed by a Guru (G). A caesura (yati) occurs after the 12th syllable.
+The complete pattern for each pāda is: GGG LLG LGL LLG GGL GGL G.
+L means Laghu, G means Guru.
+
+Language:
+The generated verse must be in sanskrit in Devanagri script.
+The Input given is in the hindi.
+Do NOT include English words, transliteration, labels, or explanations.
+
+Output Format:
+(Output exactly 4 lines, one pada per line. Nothing else.)
+",आदौ कस्यचिदाभिधानमथ भूसाध्वाखनेनाश्मशैः स्वीकारेण विधूयते न तु बहिस्तत्तत्कथाशून्यभोः तद्वत्प्राप्यतमायिकात्मकलितात्मातत्त्वमात्मीयगू र्ब्रह्मव्यागददेशनेन मननेनास्वास्यनेनाद्यगम्,Śārdūlavikrīḍita,76.0,1,1,0.631743311882019
